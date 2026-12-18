@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rooftop 164 · Bar y Restaurant Lounge en el 4.º piso, La Oroya</title>
+  <meta name="description" content="Rooftop 164, bar y restaurant lounge en el 4.º piso del Edificio Belfort, La Oroya. Coctelería de autor y clásica, cocina fusión andina, alitas, parrillas y música. Viernes y sábado, juerga." />
+  <meta name="theme-color" content="#060709" />
+  <link rel="icon" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+
+  <!-- Íconos propios del rubro (trazo fino, se usan con <use href="#i-...">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-copa" viewBox="0 0 48 48"><path d="M8 8h32L24 26z"/><path d="M24 26v14M15 41h18"/><path d="M13 13h22"/><circle cx="33" cy="8" r="4"/></symbol>
+      <symbol id="i-tiki" viewBox="0 0 48 48"><path d="M14 10h20l-2 32H16z"/><path d="M18 18h4M26 18h4M19 26c3 2 7 2 10 0M18 33h12"/><path d="M28 10l6-7M24 10c0-3 2-5 5-5"/></symbol>
+      <symbol id="i-botella" viewBox="0 0 48 48"><path d="M20 4h8v8c0 3 6 5 6 12v18a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2V24c0-7 6-9 6-12z"/><path d="M14 26h20v10H14z"/></symbol>
+      <symbol id="i-roca" viewBox="0 0 48 48"><path d="M10 14h28l-3 28H13z"/><path d="M17 24h9v8h-9z"/><path d="M11 22h26"/></symbol>
+      <symbol id="i-limon" viewBox="0 0 48 48"><path d="M14 12h20l-3 30H17z"/><path d="M16 20h16"/><circle cx="34" cy="11" r="6"/><path d="M34 5v12M28 11h12M30 7l8 8M38 7l-8 8"/></symbol>
+      <symbol id="i-taza" viewBox="0 0 48 48"><path d="M9 20h25v12a9 9 0 0 1-9 9h-7a9 9 0 0 1-9-9z"/><path d="M34 23h3a5 5 0 0 1 0 10h-3"/><path d="M17 15c0-3 3-3 3-7M25 15c0-3 3-3 3-7"/></symbol>
+      <symbol id="i-cerveza" viewBox="0 0 48 48"><path d="M10 14h22v26a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3z"/><path d="M32 19h4a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-4"/><path d="M10 14c0-5 4-8 7-6 2-4 9-4 11 0 3-1 6 2 4 6"/><path d="M17 22v14M24 22v14"/></symbol>
+      <symbol id="i-fuego" viewBox="0 0 48 48"><path d="M24 44c-8 0-13-6-13-13 0-9 8-12 8-22 5 3 9 9 9 15 2-2 3-4 3-8 5 4 6 10 6 15 0 7-5 13-13 13z"/><path d="M24 44c-3 0-5-2-5-5 0-4 5-6 5-11 3 3 5 7 5 11 0 3-2 5-5 5z"/></symbol>
+      <symbol id="i-burger" viewBox="0 0 48 48"><path d="M8 20c0-7 7-12 16-12s16 5 16 12z"/><path d="M6 26c4 2 8-2 12 0s8-2 12 0 8-2 12 0"/><path d="M8 31h32"/><path d="M9 35h30a1 1 0 0 1 1 1 5 5 0 0 1-5 5H13a5 5 0 0 1-5-5 1 1 0 0 1 1-1z"/><path d="M18 14h.01M24 12h.01M30 14h.01"/></symbol>
+      <symbol id="i-alita" viewBox="0 0 48 48"><path d="M30 8c7 1 11 7 10 14-1 8-9 12-15 11-2 0-4-1-5-2l-6 6"/><path d="M30 8c-8 0-13 8-12 15 0 2 1 4 2 6l-6 6"/><path d="M12 33l-3 3a3 3 0 1 0 2 5 3 3 0 1 0 5-2l3-3"/><path d="M27 15c3 0 6 2 7 5"/></symbol>
+      <symbol id="i-brocheta" viewBox="0 0 48 48"><path d="M6 42L42 6"/><path d="M13 27l8 8-4 4-8-8zM21 19l8 8-4 4-8-8zM29 11l8 8-4 4-8-8z"/></symbol>
+      <symbol id="i-pasta" viewBox="0 0 48 48"><path d="M5 26h38c0 9-8 16-19 16S5 35 5 26z"/><path d="M12 26c0-5 4-7 7-5s5-4 9-2 6 0 8 3 2 3 2 4"/><path d="M30 4v14M34 4v14M38 4v14M30 12h8"/></symbol>
+      <symbol id="i-arroz" viewBox="0 0 48 48"><path d="M5 24h38c0 10-8 17-19 17S5 34 5 24z"/><path d="M10 24c1-5 6-8 14-8s13 3 14 8"/><path d="M16 20h.01M22 18h.01M28 19h.01M33 21h.01M19 22h.01M26 22h.01"/><path d="M30 4l-6 12M38 6l-9 11"/></symbol>
+      <symbol id="i-parrilla" viewBox="0 0 48 48"><path d="M6 22h36"/><path d="M8 22c0 9 7 14 16 14s16-5 16-14"/><path d="M14 36l-4 8M34 36l4 8"/><path d="M12 16h24"/><path d="M18 11c0-2 2-2 2-5M24 11c0-2 2-2 2-5M30 11c0-2 2-2 2-5"/></symbol>
+      <symbol id="i-tabla" viewBox="0 0 48 48"><path d="M4 30h34a6 6 0 0 1 0 12H4z"/><path d="M38 30v-2a3 3 0 0 1 6 0v8"/><path d="M10 30c0-6 4-10 9-10s9 4 9 10"/><path d="M15 26c2-2 6-2 8 0"/></symbol>
+      <symbol id="i-papas" viewBox="0 0 48 48"><path d="M12 22h24l-3 21H15z"/><path d="M17 22l-2-15M22 22V5M27 22l1-15M32 22l3-12"/><path d="M14 30c6 3 14 3 20 0"/></symbol>
+      <symbol id="i-olla" viewBox="0 0 48 48"><path d="M8 20h32v14a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z"/><path d="M4 22h4M40 22h4"/><path d="M6 20h36"/><path d="M18 14c0-3 3-3 3-7M27 14c0-3 3-3 3-7"/></symbol>
+      <symbol id="i-micro" viewBox="0 0 48 48"><rect x="17" y="4" width="14" height="22" rx="7"/><path d="M11 22a13 13 0 0 0 26 0"/><path d="M24 35v8M17 44h14"/><path d="M17 12h14M17 17h14"/></symbol>
+      <symbol id="i-disco" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="5"/><circle cx="24" cy="24" r="11"/><path d="M38 6l4 4-10 10"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 44S10 29 10 19a14 14 0 0 1 28 0c0 10-14 25-14 25z"/><circle cx="24" cy="19" r="5"/></symbol>
+      <symbol id="i-reloj" viewBox="0 0 48 48"><circle cx="24" cy="25" r="17"/><path d="M24 15v10l7 5"/></symbol>
+      <symbol id="i-piso" viewBox="0 0 48 48"><path d="M6 42h36"/><path d="M10 42V12h28v30"/><path d="M16 18h4M28 18h4M16 26h4M28 26h4M16 34h4M28 34h4"/><path d="M10 12l14-8 14 8"/></symbol>
+      <symbol id="i-gente" viewBox="0 0 48 48"><circle cx="17" cy="15" r="6"/><circle cx="33" cy="17" r="5"/><path d="M5 40c0-8 5-13 12-13s12 5 12 13"/><path d="M29 30c2-2 3-2 5-2 6 0 9 5 9 12"/></symbol>
+      <symbol id="i-imprimir" viewBox="0 0 48 48"><path d="M14 18V6h20v12"/><rect x="6" y="18" width="36" height="16" rx="3"/><path d="M14 28h20v14H14z"/><path d="M18 34h12M18 38h8"/></symbol>
+      <symbol id="i-tel" viewBox="0 0 48 48"><path d="M14 6l6 10-4 4c2 5 7 10 12 12l4-4 10 6-3 7c-1 2-3 3-5 3C19 43 5 29 4 14c0-2 1-4 3-5z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 48 48"><path d="M7 41l3-9a17 17 0 1 1 7 6z"/><path d="M18 16c-1 1-2 3-1 5 2 5 5 8 10 10 2 1 4 0 5-1l1-2-4-2-2 2c-3-1-5-3-6-6l2-2-2-4z"/></symbol>
+      <symbol id="i-ig" viewBox="0 0 48 48"><rect x="7" y="7" width="34" height="34" rx="10"/><circle cx="24" cy="24" r="8"/><path d="M34 13h.01"/></symbol>
+      <symbol id="i-fb" viewBox="0 0 48 48"><path d="M27 42V26h6l1-6h-7v-4c0-2 1-3 3-3h4V7h-6c-6 0-8 4-8 9v4h-5v6h5v16"/></symbol>
+      <symbol id="i-tt" viewBox="0 0 48 48"><path d="M27 6v25a7 7 0 1 1-7-7"/><path d="M27 6c1 6 5 10 12 10"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Pantalla de carga: la luna del logo sale sobre el cuarto piso -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__in">
+      <svg class="loader__moon" viewBox="0 0 120 120"><circle class="loader__ring" cx="60" cy="60" r="44"/><path class="loader__crescent" d="M60 16a44 44 0 1 0 0 88 34 34 0 1 1 0-88z"/></svg>
+      <div class="loader__num"><span></span>1 6 4<span></span></div>
+      <p class="loader__floor">4.º piso · La Oroya</p>
+    </div>
+  </div>
+
+  <!-- ============ CABECERA (única navegación) ============ -->
+  <header class="topbar" id="topbar">
+    <span class="brand"><img src="img/logo.png" alt="164 Rooftop Bar · Restaurant Lounge" width="140" height="62" /></span>
+    <nav class="nav" id="nav" aria-label="Secciones">
+      <a href="#inicio" data-view="inicio"><i class="phase" data-phase="0.12"></i>Inicio</a>
+      <a href="#carta" data-view="carta"><i class="phase" data-phase="0.25"></i>Carta</a>
+      <a href="#barra" data-view="barra"><i class="phase" data-phase="0.38"></i>Barra</a>
+      <a href="#noches" data-view="noches"><i class="phase" data-phase="0.5"></i>Noches</a>
+      <a href="#local" data-view="local"><i class="phase" data-phase="0.62"></i>El 4.º piso</a>
+      <a href="#reservas" data-view="reservas"><i class="phase" data-phase="0.75"></i>Reservas</a>
+    </nav>
+    <span class="status" id="status"></span>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <div class="eclipse" id="eclipse" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ===================== INICIO ===================== -->
+    <section class="view" id="inicio" aria-label="Inicio">
+      <div class="sky">
+        <img class="sky__photo" src="img/cielo-andino.webp" alt="" />
+        <canvas class="sky__stars" id="stars"></canvas>
+        <div class="sky__moon"><img src="img/luna.png" alt="" /></div>
+        <div class="sky__city" aria-hidden="true"></div>
+        <div class="sky__glass" aria-hidden="true"></div>
+
+        <div class="hero wrap">
+          <p class="kicker">Bar · Restaurant Lounge · La Oroya</p>
+          <h1>La luna se sirve<br /><em>en el cuarto piso.</em></h1>
+          <p class="hero__lead">Coctelería de autor y clásica, cocina fusión andina hecha al fuego y música hasta la medianoche, arriba de la ciudad, en el Edificio Belfort.</p>
+          <ul class="hero__facts">
+            <li><svg><use href="#i-reloj"/></svg><span><b>Todos los días</b>desde las 6:30 p.m.</span></li>
+            <li><svg><use href="#i-disco"/></svg><span><b>Viernes y sábado</b>noche de juerga</span></li>
+            <li><svg><use href="#i-piso"/></svg><span><b>4.º piso</b>Edificio Belfort, al costado del SEYO</span></li>
+          </ul>
+        </div>
+        <p class="sky__hint" aria-hidden="true">Desliza</p>
+      </div>
+
+      <!-- Esta noche -->
+      <div class="tonight wrap" id="tonight"></div>
+
+      <!-- Concepto -->
+      <div class="story wrap">
+        <div class="story__head">
+          <p class="kicker">Un bar conceptual</p>
+          <h2>La historia de La Oroya,<br /><em>contada en fases de luna.</em></h2>
+          <p>El 164 nació como un homenaje a su ciudad: sus inicios, su desarrollo y su renacimiento. Por eso cada noche aquí es un ciclo completo: subes, brindas, cenas y la ciudad se enciende a tus pies.</p>
+        </div>
+        <ol class="phases">
+          <li>
+            <i class="phase phase--lg" data-phase="0.1"></i>
+            <h3>Inicios</h3>
+            <p>Un cruce de caminos entre la sierra y la costa, junto al Mantaro. Gente que llegaba, se quedaba y levantaba casa.</p>
+          </li>
+          <li>
+            <i class="phase phase--lg" data-phase="0.3"></i>
+            <h3>Desarrollo</h3>
+            <p>El tren, la metalurgia y el trabajo duro. Una ciudad que creció a fuego, como nuestra parrilla al carbón.</p>
+          </li>
+          <li>
+            <i class="phase phase--lg" data-phase="0.5"></i>
+            <h3>Renacimiento</h3>
+            <p>La Oroya de hoy, que se reinventa. La celebramos con coctelería de autor, cocina fusión y arte.</p>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Favoritos -->
+      <div class="faves wrap">
+        <div class="section-head">
+          <p class="kicker">Para empezar a elegir</p>
+          <h2>Firmas de la casa</h2>
+        </div>
+        <div class="faves__grid">
+          <article class="fave">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=70" alt="Hamburguesa con tocino" loading="lazy" />
+            <div class="fave__body"><span class="fave__tag">Con el nombre del edificio</span><h3>Belfort Burger</h3><p>Tocino premium crujiente, el toque ahumado de la carne y la salsa Belfort.</p><b>S/ 25</b></div>
+          </article>
+          <article class="fave">
+            <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=700&q=70" alt="Alitas glaseadas" loading="lazy" />
+            <div class="fave__body"><span class="fave__tag">Alitas grandes</span><h3>Alitas picante 164</h3><p>Crispy, bañadas en la salsa que lleva nuestro número. Hay nueve salsas más.</p><b>S/ 22</b></div>
+          </article>
+          <article class="fave">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700&q=70" alt="Parrillada de carnes y brochetas" loading="lazy" />
+            <div class="fave__body"><span class="fave__tag">Parrilla fusión · para 2</span><h3>Parrillada Mixta "Altitud"</h3><p>Cortes seleccionados al carbón y leña local. Con pisctonic de frutas de estación: S/ 70.</p><b>S/ 45</b></div>
+          </article>
+          <article class="fave">
+            <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=700&q=70" alt="Cóctel en vaso con hielo" loading="lazy" />
+            <div class="fave__body"><span class="fave__tag">Tiki</span><h3>Amor en Llamas</h3><p>De la línea tiki de la barra, junto al Satanás, el Mai Tai y el Singapore Sling.</p><b>S/ 25</b></div>
+          </article>
+        </div>
+        <p class="note">Fotos de platos referenciales.</p>
+      </div>
+
+      <!-- Fotos reales del salón -->
+      <div class="mosaic wrap">
+        <figure class="mosaic__a"><img src="img/salon-luna.webp" alt="Salón del Rooftop 164 con la luna iluminada en la pared" loading="lazy" /><figcaption>La luna del salón</figcaption></figure>
+        <figure class="mosaic__b"><img src="img/barra-tragos.webp" alt="Dos tragos sobre la barra de madera" loading="lazy" /><figcaption>Desde la barra</figcaption></figure>
+        <figure class="mosaic__c"><img src="img/aros-de-luz.webp" alt="Aros de luz en el techo y ventanales de noche" loading="lazy" /><figcaption>Aros de luz y ventanales</figcaption></figure>
+        <figure class="mosaic__d"><img src="img/salon-noche.webp" alt="Salón lleno con plantas colgantes y luces" loading="lazy" /><figcaption>Una noche llena</figcaption></figure>
+      </div>
+
+      <div class="numbers wrap">
+        <div><b>4.º</b><span>piso, arriba de la ciudad</span></div>
+        <div><b>10</b><span>salsas para las alitas</span></div>
+        <div><b>40+</b><span>cócteles y bebidas en la barra</span></div>
+        <div><b>S/ 20–40</b><span>por persona, según Google</span></div>
+      </div>
+    </section>
+
+    <!-- ===================== CARTA ===================== -->
+    <section class="view" id="carta" aria-label="Carta">
+      <div class="page-hero page-hero--fire">
+        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=1800&q=70" alt="" />
+        <div class="wrap">
+          <p class="kicker">Cocina fusión andina</p>
+          <h2>La carta</h2>
+          <p>Parrillas al carbón y leña local, pastas hechas a mano, arroces fusión, alitas grandes y hamburguesas. Todo lo que hoy está en nuestra pizarra, con sus precios.</p>
+        </div>
+      </div>
+
+      <div class="wrap carta-tools">
+        <div class="qr" id="qr-box">
+          <div class="qr__code" id="qr"></div>
+          <div>
+            <b>La carta en tu celular</b>
+            <span>Escanea el código desde tu mesa. La versión impresa incluye cocina y barra.</span>
+          </div>
+        </div>
+        <button class="btn btn--line" id="print-btn" type="button"><svg><use href="#i-imprimir"/></svg>Imprimir carta</button>
+      </div>
+
+      <nav class="chips wrap" id="chips" aria-label="Categorías de la carta"></nav>
+      <div class="menu wrap" id="menu-food"></div>
+      <p class="note wrap">Precios en soles. Fotos de platos referenciales.</p>
+    </section>
+
+    <!-- ===================== BARRA ===================== -->
+    <section class="view" id="barra" aria-label="Barra">
+      <div class="page-hero page-hero--bar">
+        <img src="img/barra-tragos.webp" alt="" />
+        <div class="wrap">
+          <p class="kicker">Coctelería de autor y clásica</p>
+          <h2>La barra</h2>
+          <p>Pisco, ron, vodka, gin, tequila y whiskey, una línea tiki para los que vienen a celebrar y una carta sin alcohol igual de completa.</p>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <h3 class="h-line">Cócteles</h3>
+          <p>Elige tu destilado. Precios en soles.</p>
+        </div>
+        <div class="spirits" id="spirits"></div>
+
+        <div class="tiki-band">
+          <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=1200&q=70" alt="Cóctel oscuro con frutos rojos" loading="lazy" />
+          <div class="tiki-band__txt">
+            <svg><use href="#i-tiki"/></svg>
+            <p class="kicker">Para la mesa que viene a celebrar</p>
+            <h3>Tikis</h3>
+            <ul id="tikis"></ul>
+          </div>
+        </div>
+
+        <div class="section-head section-head--row">
+          <h3 class="h-line">Sin alcohol</h3>
+          <p>V = vaso · J = jarra</p>
+        </div>
+        <div class="soft" id="soft"></div>
+
+        <div class="beer">
+          <svg><use href="#i-cerveza"/></svg>
+          <div>
+            <h3>Cerveza artesanal</h3>
+            <p>Tenemos cerveza artesanal en barra. Pregunta por los estilos que hay esta noche.</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?w=700&q=70" alt="Cerveza servida de grifo" loading="lazy" />
+        </div>
+        <p class="note">Fotos de tragos referenciales, salvo la de la barra.</p>
+      </div>
+    </section>
+
+    <!-- ===================== NOCHES ===================== -->
+    <section class="view" id="noches" aria-label="Noches">
+      <div class="page-hero page-hero--night">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1800&q=70" alt="" />
+        <div class="wrap">
+          <p class="kicker">Cocktail, comida y música</p>
+          <h2>Las noches del 164</h2>
+          <p>Entre semana, una cena tranquila con la ciudad encendida. Viernes y sábado, la juerga sube al cuarto piso.</p>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="week" id="week"></div>
+
+        <div class="juerga">
+          <div class="juerga__txt">
+            <p class="kicker">Viernes y sábado</p>
+            <h3>Juerga en el cuarto piso</h3>
+            <p>Música, tragos de la barra y la ciudad encendida detrás de los ventanales. Si vienes en grupo, reserva con tiempo.</p>
+            <ul class="ticks">
+              <li>Cócteles de autor, tikis y cerveza artesanal</li>
+              <li>Alitas, salchipapas y tablas para compartir</li>
+              <li>Mesas para grupos y celebraciones</li>
+            </ul>
+          </div>
+          <figure><img src="img/salon-noche.webp" alt="Salón del Rooftop 164 lleno en una noche de fin de semana" loading="lazy" /></figure>
+        </div>
+
+        <div class="section-head">
+          <p class="kicker">Eventos en el local</p>
+          <h3 class="h-big">Shows y fechas especiales</h3>
+        </div>
+        <div class="events">
+          <article class="event">
+            <img src="https://images.unsplash.com/photo-1585699324551-f6c309eedeca?w=900&q=70" alt="Escenario con público" loading="lazy" />
+            <div class="event__body">
+              <span class="event__tag"><svg><use href="#i-micro"/></svg>Stand Up Comedy</span>
+              <h4>"La Oroya, prepárate para reír"</h4>
+              <p>Comedy Centro presentó en el 164 una noche de stand up con Takeyork, Diego Serpa y Pogo Mendoza, con entradas vendidas por reserva.</p>
+            </div>
+          </article>
+          <article class="event">
+            <img src="img/salon-azul.webp" alt="Salón decorado con globos y corazones junto a la luna" loading="lazy" />
+            <div class="event__body">
+              <span class="event__tag"><svg><use href="#i-copa"/></svg>San Valentín</span>
+              <h4>La luna vestida de rojo</h4>
+              <p>Para el 14 de febrero el salón se decoró con globos, corazones y flores para las parejas, alrededor de la luna.</p>
+            </div>
+          </article>
+          <article class="event">
+            <img src="img/luna-del-salon.webp" alt="Rosa amarilla frente a la luna iluminada" loading="lazy" />
+            <div class="event__body">
+              <span class="event__tag"><svg><use href="#i-gente"/></svg>8 de marzo</span>
+              <h4>Día de la Mujer</h4>
+              <p>Una fecha que también celebramos en el cuarto piso. Sigue nuestras historias para enterarte de la próxima.</p>
+            </div>
+          </article>
+        </div>
+        <p class="note">Fotos de shows referenciales. La agenda de cada fin de semana se anuncia en nuestras redes.</p>
+      </div>
+    </section>
+
+    <!-- ===================== EL 4.º PISO ===================== -->
+    <section class="view" id="local" aria-label="El cuarto piso">
+      <div class="page-hero page-hero--local">
+        <img src="img/salon-luna.webp" alt="" />
+        <div class="wrap">
+          <p class="kicker">Edificio Belfort · 4.º piso</p>
+          <h2>Arriba de la ciudad</h2>
+          <p>Subes al cuarto piso y la ciudad se queda abajo. Arriba te esperan ventanales a la noche, aros de luz, plantas colgantes y una luna que nunca se oculta.</p>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="features">
+          <div><i class="phase" data-phase="0.5"></i><h4>La luna del salón</h4><p>Una gran luna iluminada preside el salón. Es la foto obligada de cada visita.</p></div>
+          <div><svg><use href="#i-piso"/></svg><h4>Ventanales de noche</h4><p>Paredes de vidrio que dejan ver las luces de La Oroya mientras cenas.</p></div>
+          <div><svg><use href="#i-copa"/></svg><h4>Barra a la vista</h4><p>Mira cómo se preparan tus cócteles en la barra de madera.</p></div>
+          <div><svg><use href="#i-gente"/></svg><h4>Para celebrar</h4><p>Cumpleaños, citas y reuniones: cuéntanos la ocasión al reservar.</p></div>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <button type="button" class="gallery__item g1" data-full="img/salon-luna.webp"><img src="img/salon-luna.webp" alt="Salón con la luna y mesas" loading="lazy" /></button>
+          <button type="button" class="gallery__item g2" data-full="img/aros-de-luz.webp"><img src="img/aros-de-luz.webp" alt="Aros de luz bajo el techo de vidrio" loading="lazy" /></button>
+          <button type="button" class="gallery__item g3" data-full="img/escalera.webp"><img src="img/escalera.webp" alt="Escalera de madera hacia el salón" loading="lazy" /></button>
+          <button type="button" class="gallery__item g4" data-full="img/barra-tragos.webp"><img src="img/barra-tragos.webp" alt="Tragos sobre la barra" loading="lazy" /></button>
+          <button type="button" class="gallery__item g5" data-full="img/salon-azul.webp"><img src="img/salon-azul.webp" alt="Salón en tonos azules con la luna" loading="lazy" /></button>
+          <button type="button" class="gallery__item g6" data-full="img/equipo.webp"><img src="img/equipo.webp" alt="Equipo de atención del Rooftop 164" loading="lazy" /></button>
+          <button type="button" class="gallery__item g7" data-full="img/salon-noche.webp"><img src="img/salon-noche.webp" alt="Salón lleno con plantas colgantes" loading="lazy" /></button>
+        </div>
+
+        <blockquote class="quote">
+          <p>"Muy romántico el ambiente, la comida muy deliciosa y el servicio excelente."</p>
+          <cite>Gabriela Estefania P. · opinión en Google</cite>
+        </blockquote>
+
+        <div class="arrive">
+          <div class="arrive__txt">
+            <p class="kicker">Cómo llegar</p>
+            <h3 class="h-big">Al costado del SEYO</h3>
+            <ul class="info">
+              <li><svg><use href="#i-pin"/></svg><span><b>Edificio Belfort, 4.º piso</b>Costado del SEYO, Santa Anita, La Oroya</span></li>
+                            <li><svg><use href="#i-reloj"/></svg><span><b>Todos los días</b>6:30 p.m. a 12 a.m.</span></li>
+            </ul>
+            <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&query=ROOFTOP%20164%20La%20Oroya" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Abrir en Google Maps</a>
+          </div>
+          <div class="arrive__map">
+            <iframe title="Mapa del Rooftop 164" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-11.5407647,-75.9265271&z=17&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESERVAS ===================== -->
+    <section class="view" id="reservas" aria-label="Reservas">
+      <div class="wrap reserve">
+        <div class="reserve__intro">
+          <p class="kicker">Reserva tu mesa</p>
+          <h2>Guarda tu lugar<br /><em>bajo la luna.</em></h2>
+          <p>Llena los datos y se abre WhatsApp con tu pedido listo para enviar. Te respondemos para confirmar la mesa.</p>
+
+          <div class="hours">
+            <h4>Horario</h4>
+            <ul id="hours"></ul>
+          </div>
+
+          <div class="tips">
+            <h4>Antes de venir</h4>
+            <ul class="ticks">
+              <li>Para viernes y sábado, reserva con anticipación.</li>
+              <li>Para cumpleaños, cuéntanos en la nota si traes torta o decoración.</li>
+              <li>Las tablas de carnes son para 2 personas.</li>
+              <li>El viernes hay caldo de gallina acevichado.</li>
+            </ul>
+          </div>
+          <a class="call" href="tel:+51978469836"><svg><use href="#i-tel"/></svg><span>¿Prefieres llamar?<b>978 469 836</b></span></a>
+        </div>
+
+        <form class="form" id="reserve-form" novalidate>
+          <div class="form__moon" aria-hidden="true"><i class="phase phase--lg" id="form-moon" data-phase="0.05"></i><span id="form-step">Completa tu reserva</span></div>
+          <label>Nombre<input name="nombre" required autocomplete="name" placeholder="¿A nombre de quién?" /></label>
+          <div class="form__row">
+            <label>Fecha<input type="date" name="fecha" required /></label>
+            <label>Hora
+              <select name="hora" required>
+                <option value="">Elige</option>
+                <option>6:30 p.m.</option><option>7:00 p.m.</option><option>7:30 p.m.</option><option>8:00 p.m.</option><option>8:30 p.m.</option><option>9:00 p.m.</option><option>9:30 p.m.</option><option>10:00 p.m.</option><option>10:30 p.m.</option>
+              </select>
+            </label>
+          </div>
+          <fieldset class="people">
+            <legend>Personas</legend>
+            <div class="stepper"><button type="button" data-step="-1" aria-label="Menos personas">−</button><output id="people">2</output><button type="button" data-step="1" aria-label="Más personas">+</button></div>
+          </fieldset>
+          <fieldset class="occasion">
+            <legend>Ocasión</legend>
+            <label><input type="radio" name="ocasion" value="Cena" checked /><span>Cena</span></label>
+            <label><input type="radio" name="ocasion" value="Cumpleaños" /><span>Cumpleaños</span></label>
+            <label><input type="radio" name="ocasion" value="Aniversario o cita" /><span>Cita</span></label>
+            <label><input type="radio" name="ocasion" value="Juerga con amigos" /><span>Juerga</span></label>
+            <label><input type="radio" name="ocasion" value="Reunión de trabajo" /><span>Trabajo</span></label>
+          </fieldset>
+          <label>Nota (opcional)<textarea name="nota" rows="3" placeholder="Mesa junto a la luna, torta, alergias…"></textarea></label>
+          <p class="form__err" id="form-err" role="alert"></p>
+          <button class="btn btn--gold" type="submit"><svg><use href="#i-wa"/></svg>Enviar reserva por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <img src="img/logo.png" alt="164 Rooftop Bar" width="120" height="53" />
+      <p>Edificio Belfort, 4.º piso · Costado del SEYO, Santa Anita, La Oroya</p>
+      <div class="social">
+        <a href="https://instagram.com/rooftopbar164" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/Rooftop164" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="https://tiktok.com/@rooftop164" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tt"/></svg></a>
+      </div>
+      <small>© <span id="year"></span> Rooftop 164 · Bar y Restaurant Lounge</small>
+    </div>
+  </footer>
+
+  <!-- Visor de fotos -->
+  <div class="lightbox" id="lightbox" hidden><button type="button" aria-label="Cerrar foto">×</button><img alt="" /></div>
+
+  <!-- Solo para imprimir -->
+  <div class="print-head" aria-hidden="true">
+    <div><b>164 · ROOFTOP BAR</b><span>Restaurant Lounge · Edificio Belfort, 4.º piso, La Oroya · WhatsApp 978 469 836</span></div>
+    <div class="print-qr" id="print-qr"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script src="main.js?v=2"></script>
+</body>
+</html>
